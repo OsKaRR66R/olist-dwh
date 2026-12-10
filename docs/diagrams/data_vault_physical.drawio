@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Физическая ER-диаграмма DDS">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1846" pageHeight="1200" background="#f8fafc" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Физическая ER-диаграмма DDS" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=30;fontColor=#142640;fontStyle=1;">
+          <mxGeometry x="40" y="16" width="1766" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="PostgreSQL 17 · схема dds · 16 таблиц" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#455b74;fontStyle=0;">
+          <mxGeometry x="40" y="53" width="1766" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_customer" value="&lt;div style=&quot;height:43px;background:#256195;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;HUB&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;hub_customer&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  customer_unique_id · olist_id&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;record_source · text&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="40" y="115" width="326" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_order" value="&lt;div style=&quot;height:43px;background:#256195;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;HUB&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;hub_order&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  order_id · olist_id&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;record_source · text&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="400" y="115" width="326" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_product" value="&lt;div style=&quot;height:43px;background:#256195;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;HUB&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;hub_product&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  product_id · olist_id&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;record_source · text&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="760" y="115" width="326" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_seller" value="&lt;div style=&quot;height:43px;background:#256195;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;HUB&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;hub_seller&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  seller_id · olist_id&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;record_source · text&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="1120" y="115" width="326" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="link_order_customer" value="&lt;div style=&quot;height:43px;background:#286e67;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;LINK&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;link_order_customer&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;FK  order_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;FK  customer_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;customer_id · olist_id&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;UK  order_hk&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  customer_id&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="40" y="360" width="326" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="link_order_item" value="&lt;div style=&quot;height:43px;background:#286e67;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;LINK&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;link_order_item&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;FK  order_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;FK  product_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;FK  seller_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;order_item_id · integer&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  order_hk, order_item_id&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="760" y="360" width="326" height="209" as="geometry" />
+        </mxCell>
+        <mxCell id="link_order_payment" value="&lt;div style=&quot;height:43px;background:#286e67;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;LINK&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;link_order_payment&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;FK  order_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;payment_sequential · integer&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  order_hk, payment_sequential&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="760" y="625" width="326" height="169" as="geometry" />
+        </mxCell>
+        <mxCell id="link_order_review" value="&lt;div style=&quot;height:43px;background:#286e67;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;LINK&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;link_order_review&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  hash_key · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;FK  order_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;review_id · olist_id&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;UK  order_hk, review_id&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="760" y="875" width="326" height="169" as="geometry" />
+        </mxCell>
+        <mxCell id="ref_product_category" value="&lt;div style=&quot;height:43px;background:#8a602d;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;СПРАВОЧНИК&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;ref_product_category&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK  product_category_name · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;product_category_name_english · text?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;record_source · text&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="1480" y="115" width="326" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="sat_order_customer" value="&lt;div style=&quot;height:43px;background:#69488b;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;SATELLITE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;sat_order_customer&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK / FK  parent_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;PK  load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;hash_diff · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;customer_zip_code_prefix · zip_prefix&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;customer_city · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;customer_state · state_code&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="40" y="875" width="326" height="189" as="geometry" />
+        </mxCell>
+        <mxCell id="sat_order" value="&lt;div style=&quot;height:43px;background:#69488b;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;SATELLITE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;sat_order&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK / FK  parent_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;PK  load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;hash_diff · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;order_status · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;order_purchase_timestamp · timestamp&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;order_approved_at · timestamp?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;order_delivered_carrier_date · timestamp?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;order_delivered_customer_date · timestamp?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;order_estimated_delivery_date · timestamp&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="400" y="875" width="326" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="sat_product" value="&lt;div style=&quot;height:43px;background:#69488b;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;SATELLITE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;sat_product&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK / FK  parent_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;PK  load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;hash_diff · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;FK  product_category_name · text?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;product_name_length · integer?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;product_description_length · integer?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;product_photos_qty · integer?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;product_weight_g · integer?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;product_length_cm · integer?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;product_height_cm · integer?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;product_width_cm · integer?&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="1480" y="360" width="326" height="289" as="geometry" />
+        </mxCell>
+        <mxCell id="sat_seller" value="&lt;div style=&quot;height:43px;background:#69488b;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;SATELLITE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;sat_seller&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK / FK  parent_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;PK  load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;hash_diff · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;seller_zip_code_prefix · zip_prefix&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;seller_city · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;seller_state · state_code&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="1480" y="875" width="326" height="189" as="geometry" />
+        </mxCell>
+        <mxCell id="sat_order_item" value="&lt;div style=&quot;height:43px;background:#69488b;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;SATELLITE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;sat_order_item&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK / FK  parent_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;PK  load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;hash_diff · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;shipping_limit_date · timestamp&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;price · num(12,2)&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;freight_value · num(12,2)&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="1120" y="360" width="326" height="189" as="geometry" />
+        </mxCell>
+        <mxCell id="sat_order_payment" value="&lt;div style=&quot;height:43px;background:#69488b;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;SATELLITE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;sat_order_payment&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK / FK  parent_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;PK  load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;hash_diff · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;payment_type · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;payment_installments · integer&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;payment_value · num(12,2)&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="1120" y="625" width="326" height="189" as="geometry" />
+        </mxCell>
+        <mxCell id="sat_order_review" value="&lt;div style=&quot;height:43px;background:#69488b;color:white;padding-left:11px;text-align:left;&quot;&gt;&lt;div style=&quot;font-size:9px;padding-top:4px;&quot;&gt;&lt;b&gt;SATELLITE&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:17px;&quot;&gt;&lt;b&gt;sat_order_review&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;PK / FK  parent_hk · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;PK  load_date · timestamptz&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;record_source · text&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;hash_diff · sha256&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;review_score · smallint&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;review_comment_title · text?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;review_comment_message · text?&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#f2f6fa&quot;&gt;review_creation_date · timestamp&lt;/div&gt;&lt;div style=&quot;font-size:14px;line-height:20px;padding-left:11px;background:#ffffff&quot;&gt;review_answer_timestamp · timestamp&lt;/div&gt;" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=0;fillColor=#ffffff;strokeColor=#cad7e5;overflow=hidden;">
+          <mxGeometry x="1120" y="875" width="326" height="229" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="1" source="hub_customer" target="link_order_customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.3067;exitY=1.0000;entryX=0.3067;entryY=0.0000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="link_order_customer" target="sat_order_customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.3067;exitY=1.0000;entryX=0.3067;entryY=0.0000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="hub_order" target="sat_order" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.3252;exitY=1.0000;entryX=0.3252;entryY=0.0000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="hub_product" target="link_order_item" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.3466;exitY=1.0000;entryX=0.3466;entryY=0.0000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="ref_product_category" target="sat_product" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.8129;exitY=1.0000;entryX=0.8129;entryY=0.0000;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="hub_order" target="link_order_customer" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.1871;exitY=1.0000;entryX=0.7607;entryY=0.0000;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="461" y="308" />
+              <mxPoint x="288" y="308" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="hub_order" target="link_order_item" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=1.0000;exitY=0.5426;entryX=0.0000;entryY=0.2871;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="744" y="185" />
+              <mxPoint x="744" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="1" source="hub_order" target="link_order_payment" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=1.0000;exitY=0.5426;entryX=0.0000;entryY=0.3846;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="744" y="185" />
+              <mxPoint x="744" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" edge="1" parent="1" source="hub_order" target="link_order_review" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=1.0000;exitY=0.5426;entryX=0.0000;entryY=0.3846;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="744" y="185" />
+              <mxPoint x="744" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge9" edge="1" parent="1" source="link_order_item" target="sat_order_item" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=1.0000;exitY=0.3732;entryX=0.0000;entryY=0.4127;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge10" edge="1" parent="1" source="link_order_payment" target="sat_order_payment" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=1.0000;exitY=0.4615;entryX=0.0000;entryY=0.4127;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" edge="1" parent="1" source="link_order_review" target="sat_order_review" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=1.0000;exitY=0.4615;entryX=0.0000;entryY=0.3406;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge12" edge="1" parent="1" source="hub_seller" target="link_order_item" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.2209;exitY=1.0000;entryX=0.7914;entryY=0.0000;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1192" y="330" />
+              <mxPoint x="1018" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge13" edge="1" parent="1" source="hub_product" target="sat_product" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=0.8773;exitY=1.0000;entryX=0.0000;entryY=0.2249;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1046" y="280" />
+              <mxPoint x="1465" y="280" />
+              <mxPoint x="1465" y="425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge14" edge="1" parent="1" source="hub_seller" target="sat_seller" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#627a95;exitX=1.0000;exitY=0.4186;entryX=0.0000;entryY=0.4233;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1455" y="169" />
+              <mxPoint x="1455" y="955" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_0_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="148" y="337" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_1_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="148" y="852" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_2_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="514" y="852" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_3_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="881" y="337" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_4_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="1753" y="337" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_5_0" value="0..1" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="298" y="336" width="36" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_9_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="1090" y="416" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_10_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="1090" y="681" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_11_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="1090" y="931" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_12_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="1028" y="337" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_13_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="1452" y="403" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="label_14_0" value="0..*" vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#455b74;fontStyle=1;">
+          <mxGeometry x="1451" y="933" width="34" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="PK — первичный ключ, FK — внешний ключ, UK — уникальность. ? — допускается NULL. sha256 — bytea длиной 32 байта. Стрелка от родителя к дочерней таблице." vertex="1" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#455b74;fontStyle=0;">
+          <mxGeometry x="40" y="1152" width="1766" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
